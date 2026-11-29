@@ -15,7 +15,7 @@
   <img alt="pnpm" src="https://img.shields.io/badge/pnpm-10.33-f69220?logo=pnpm&logoColor=white">
   <img alt="Vercel" src="https://img.shields.io/badge/deployed%20on-Vercel-black?logo=vercel">
   <a href=".github/CONTRIBUTING.md#a-map-of-the-code-optional"><img alt="Code map: graphify" src="https://img.shields.io/badge/code%20map-graphify-0b7285"></a>
-  <a href="https://m8ven.ai/mcp/bagetai/harness-hub-oss?s=readme"><img alt="M8ven Trust" src="https://m8ven.ai/badge/mcp/bagetai/harness-hub-oss?variant=verified"></a>
+  <a href="https://m8ven.ai/mcp/bagetai-harness-hub-oss-lok3sx?s=readme"><img alt="M8ven Score" src="https://m8ven.ai/badge/mcp/bagetai-harness-hub-oss-lok3sx?v=1cbaffab867b33da2d4a1193f8b76eb6"></a>
 </p>
 
 <p align="center"><img src="docs/harness.gif" alt="A harness page in Harness Hub: its prompt, skill, tool, hooks and memory connect to the harness one by one, someone clicks Run in Claude, and runs come back from Claude and ChatGPT, each marked fine" width="560"></p>
