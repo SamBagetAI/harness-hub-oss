@@ -48,6 +48,11 @@ harness calls and what calls it. The map stays on your machine: `graphify-out/` 
 A change comes with tests in the layer that can see it (the Tests section of
 [docs/how-it-works.md](../docs/how-it-works.md) says which), and with that page brought up to date.
 
+If you work with Claude Code, the repo's Stop hook (`.claude/settings.json`) runs `pnpm typecheck` and
+`pnpm test` when the agent says it is done and code files changed, and sends it back to fix a failure,
+at most three times per session. Claude Code asks you to trust the project before it runs. Set
+`STOP_CHECK=off` to skip it.
+
 ## Pull requests
 
 - One change per pull request, with a short description of what it changes for the person using
